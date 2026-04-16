@@ -1,1 +1,1 @@
-print("Привет, это мой проект!")
+print("Hello, this is my project.!")
